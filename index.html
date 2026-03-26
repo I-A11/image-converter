@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Browser Image Converter</h2>
+
+    <input type="file" id="upload" accept="image/*" />
+
+    <select id="format">
+      <option value="image/png">PNG</option>
+      <option value="image/jpeg">JPEG</option>
+      <option value="image/webp">WebP</option>
+    </select>
+
+    <button onclick="convertImage()">Convert</button>
+
+    <br /><br />
+
+    <a id="download" style="display: none">Download Converted Image</a>
+    <script src="app.js"></script>
+  </body>
+</html>
